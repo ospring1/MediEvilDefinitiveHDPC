@@ -1,0 +1,766 @@
+{
+  "game": {
+    "id": "SCUS-942.27",
+    "name": "MediEvil",
+    "output": "../generated"
+  },
+  "cue": "../disc/MediEvil (USA).cue",
+  "funcMap": "funcmaps/main.json",
+  "debug": false,
+  "pointerScan": true,
+  "disableHle": [],
+  "overlays": [
+    {
+      "name": "game",
+      "file": "MEDIEVIL.EXE",
+      "funcMap": "funcmaps/game.json",
+      "skip": 2048,
+      "base": "0x80021CA4",
+      "functions": [
+        {
+          "address": "80099A54",
+          "name": "func_80099A54"
+        }
+      ]
+    },
+    {
+      "name": "ac",
+      "file": "OVERLAYS/AC.BIN",
+      "funcMap": "funcmaps/ac.json",
+      "base": "0x80010000",
+      "functions": []
+    },
+    {
+      "name": "ag",
+      "file": "OVERLAYS/AG.BIN",
+      "funcMap": "funcmaps/ag.json",
+      "base": "0x80010000",
+      "functions": []
+    },
+    {
+      "name": "cc",
+      "file": "OVERLAYS/CC.BIN",
+      "funcMap": "funcmaps/cc.json",
+      "base": "0x80010000",
+      "functions": []
+    },
+    {
+      "name": "ch",
+      "file": "OVERLAYS/CH.BIN",
+      "funcMap": "funcmaps/ch.json",
+      "base": "0x80010000",
+      "functions": [
+        {
+          "address": "0x800100E0"
+        }
+      ]
+    },
+    {
+      "name": "cr",
+      "file": "OVERLAYS/CR.BIN",
+      "funcMap": "funcmaps/cr.json",
+      "base": "0x80010000",
+      "functions": []
+    },
+    {
+      "name": "credits",
+      "file": "OVERLAYS/CREDITS.BIN",
+      "funcMap": "funcmaps/credits.json",
+      "base": "0x80010000",
+      "functions": []
+    },
+    {
+      "name": "dc",
+      "file": "OVERLAYS/DC.BIN",
+      "funcMap": "funcmaps/dc.json",
+      "base": "0x80010000",
+      "functions": []
+    },
+    {
+      "name": "ee",
+      "file": "OVERLAYS/EE.BIN",
+      "funcMap": "funcmaps/ee.json",
+      "base": "0x80010000",
+      "functions": []
+    },
+    {
+      "name": "eh",
+      "file": "OVERLAYS/EH.BIN",
+      "funcMap": "funcmaps/eh.json",
+      "base": "0x80010000",
+      "functions": []
+    },
+    {
+      "name": "gg",
+      "file": "OVERLAYS/GG.BIN",
+      "funcMap": "funcmaps/gg.json",
+      "base": "0x80010000",
+      "functions": [
+        {
+          "address": "0x80010078"
+        }
+      ]
+    },
+    {
+      "name": "gs",
+      "file": "OVERLAYS/GS.BIN",
+      "funcMap": "funcmaps/gs.json",
+      "base": "0x80010000",
+      "functions": [
+        {
+          "address": "0x80010148"
+        }
+      ]
+    },
+    {
+      "name": "gy1",
+      "file": "OVERLAYS/GY1.BIN",
+      "funcMap": "funcmaps/gy1.json",
+      "base": "0x80010000",
+      "functions": []
+    },
+    {
+      "name": "gy2",
+      "file": "OVERLAYS/GY2.BIN",
+      "funcMap": "funcmaps/gy2.json",
+      "base": "0x80010000",
+      "functions": []
+    },
+    {
+      "name": "hh",
+      "file": "OVERLAYS/HH.BIN",
+      "funcMap": "funcmaps/hh.json",
+      "base": "0x80010000",
+      "functions": []
+    },
+    {
+      "name": "hr",
+      "file": "OVERLAYS/HR.BIN",
+      "funcMap": "funcmaps/hr.json",
+      "base": "0x80010000",
+      "functions": []
+    },
+    {
+      "name": "ia",
+      "file": "OVERLAYS/IA.BIN",
+      "funcMap": "funcmaps/ia.json",
+      "base": "0x80010000",
+      "functions": []
+    },
+    {
+      "name": "la",
+      "file": "OVERLAYS/LA.BIN",
+      "funcMap": "funcmaps/la.json",
+      "base": "0x80010000",
+      "functions": []
+    },
+    {
+      "name": "landmap",
+      "file": "OVERLAYS/LANDMAP.BIN",
+      "funcMap": "funcmaps/landmap.json",
+      "base": "0x80010000",
+      "functions": []
+    },
+    {
+      "name": "pd",
+      "file": "OVERLAYS/PD.BIN",
+      "funcMap": "funcmaps/pd.json",
+      "base": "0x80010000",
+      "functions": []
+    },
+    {
+      "name": "pg",
+      "file": "OVERLAYS/PG.BIN",
+      "funcMap": "funcmaps/pg.json",
+      "base": "0x80010000",
+      "functions": []
+    },
+    {
+      "name": "ps",
+      "file": "OVERLAYS/PS.BIN",
+      "funcMap": "funcmaps/ps.json",
+      "base": "0x80010000",
+      "functions": []
+    },
+    {
+      "name": "sf",
+      "file": "OVERLAYS/SF.BIN",
+      "funcMap": "funcmaps/sf.json",
+      "base": "0x80010000",
+      "functions": []
+    },
+    {
+      "name": "sv",
+      "file": "OVERLAYS/SV.BIN",
+      "funcMap": "funcmaps/sv.json",
+      "base": "0x80010000",
+      "functions": []
+    },
+    {
+      "name": "td",
+      "file": "OVERLAYS/TD.BIN",
+      "funcMap": "funcmaps/td.json",
+      "base": "0x80010000",
+      "functions": []
+    },
+    {
+      "name": "tl",
+      "file": "OVERLAYS/TL.BIN",
+      "funcMap": "funcmaps/tl.json",
+      "base": "0x80010000",
+      "functions": []
+    },
+    {
+      "name": "zl",
+      "file": "OVERLAYS/ZL.BIN",
+      "funcMap": "funcmaps/zl.json",
+      "base": "0x80010000",
+      "functions": []
+    }
+  ],
+  "patches": [
+    {
+      "overlay": "game",
+      "function": "func_8004F2B0",
+      "target": "Recompiled.WidescreenPatch.BeginScreenFadeRender",
+      "mode": "pre"
+    },
+    {
+      "overlay": "game",
+      "function": "func_8004F2B0",
+      "target": "Recompiled.WidescreenPatch.EndScreenFadeRender",
+      "mode": "post"
+    },
+    {
+      "overlay": "game",
+      "address": "8005176C",
+      "target": "Recompiled.TerrainPatch.Capture",
+      "mode": "pre"
+    },
+    {
+      "overlay": "game",
+      "address": "80021CEC",
+      "target": "Recompiled.CullPatch.func_80021CEC",
+      "mode": "replace"
+    },
+    {
+      "overlay": "game",
+      "address": "80021DEC",
+      "target": "Recompiled.CullPatch.func_80021DEC",
+      "mode": "replace"
+    },
+    {
+      "overlay": "game",
+      "address": "80022000",
+      "target": "Recompiled.CullPatch.func_80022000",
+      "mode": "replace"
+    },
+    {
+      "overlay": "game",
+      "address": "800223F0",
+      "target": "Recompiled.CullPatch.func_800223F0",
+      "mode": "replace"
+    },
+    {
+      "overlay": "game",
+      "address": "80024A90",
+      "target": "Recompiled.CullPatch.func_80024A90",
+      "mode": "replace"
+    },
+    {
+      "overlay": "game",
+      "address": "80025260",
+      "target": "Recompiled.CullPatch.func_80025260",
+      "mode": "replace"
+    },
+    {
+      "overlay": "game",
+      "address": "8009A4C8",
+      "target": "Recompiled.CullPatch.func_8009A4C8",
+      "mode": "replace"
+    },
+    {
+      "overlay": "game",
+      "address": "8009A61C",
+      "target": "Recompiled.CullPatch.func_8009A61C",
+      "mode": "replace"
+    },
+    {
+      "overlay": "tl",
+      "address": "80010808",
+      "target": "Recompiled.CullPatch.func_80010808_tl",
+      "mode": "replace"
+    },
+    {
+      "overlay": "game",
+      "address": "800B0068",
+      "mode": "precise"
+    },
+    {
+      "overlay": "game",
+      "address": "800B0240",
+      "mode": "precise"
+    },
+    {
+      "overlay": "game",
+      "address": "800B0458",
+      "mode": "precise"
+    },
+    {
+      "overlay": "game",
+      "address": "800B065C",
+      "mode": "precise"
+    },
+    {
+      "overlay": "game",
+      "address": "800B0900",
+      "mode": "precise"
+    },
+    {
+      "overlay": "game",
+      "address": "800B0AC0",
+      "mode": "precise"
+    },
+    {
+      "overlay": "game",
+      "address": "800B0CB8",
+      "mode": "precise"
+    },
+    {
+      "overlay": "game",
+      "address": "800B0EA4",
+      "mode": "precise"
+    },
+    {
+      "overlay": "game",
+      "address": "800B59C8",
+      "mode": "precise"
+    },
+    {
+      "overlay": "game",
+      "address": "800B5DA4",
+      "mode": "precise"
+    },
+    {
+      "overlay": "game",
+      "address": "800B6238",
+      "mode": "precise"
+    },
+    {
+      "overlay": "game",
+      "address": "800B6724",
+      "mode": "precise"
+    },
+    {
+      "overlay": "game",
+      "address": "800B6E70",
+      "mode": "precise"
+    },
+    {
+      "overlay": "game",
+      "address": "800B7224",
+      "mode": "precise"
+    },
+    {
+      "overlay": "game",
+      "address": "800B76BC",
+      "mode": "precise"
+    },
+    {
+      "overlay": "game",
+      "address": "800B7A04",
+      "mode": "precise"
+    },
+    {
+      "overlay": "game",
+      "address": "800B7DBC",
+      "mode": "precise"
+    },
+    {
+      "overlay": "game",
+      "address": "800B8288",
+      "mode": "precise"
+    },
+    {
+      "overlay": "game",
+      "address": "800B89A8",
+      "mode": "precise"
+    },
+    {
+      "overlay": "game",
+      "address": "800B906C",
+      "mode": "precise"
+    },
+    {
+      "overlay": "landmap",
+      "address": "80012B38",
+      "target": "Recompiled.LandMapPatch.func_80012B38",
+      "mode": "replace"
+    },
+    {
+      "overlay": "landmap",
+      "address": "80012EEC",
+      "target": "Recompiled.LandMapPatch.func_80012EEC",
+      "mode": "replace"
+    },
+    {
+      "overlay": "landmap",
+      "address": "80012F58",
+      "target": "Recompiled.LandMapPatch.func_80012F58_landmap",
+      "mode": "replace"
+    },
+    {
+      "overlay": "landmap",
+      "address": "800132A4",
+      "target": "Recompiled.LandMapPatch.func_800132A4_landmap",
+      "mode": "replace"
+    },
+    {
+      "overlay": "landmap",
+      "address": "80013BB8",
+      "target": "Recompiled.LandMapPatch.func_80013BB8",
+      "mode": "replace"
+    },
+    {
+      "overlay": "landmap",
+      "address": "80013C08",
+      "target": "Recompiled.LandMapPatch.func_80013C08",
+      "mode": "replace"
+    },
+    {
+      "overlay": "game",
+      "address": "8009FD78",
+      "target": "Recompiled.TerrainPatch.PrepareFrame",
+      "mode": "pre"
+    },
+    {
+      "overlay": "game",
+      "address": "8009F2F4",
+      "target": "Recompiled.TerrainPatch.ReleaseViewport",
+      "mode": "pre"
+    },
+    {
+      "overlay": "game",
+      "address": "800B36CC",
+      "target": "Recompiled.CullPatch.func_800B36CC",
+      "mode": "replace"
+    },
+    {
+      "overlay": "game",
+      "address": "800B3FAC",
+      "target": "Recompiled.CullPatch.func_800B3FAC",
+      "mode": "replace"
+    },
+    {
+      "overlay": "game",
+      "address": "800B41C8",
+      "target": "Recompiled.CullPatch.func_800B41C8",
+      "mode": "replace"
+    },
+    {
+      "overlay": "game",
+      "address": "800A105C",
+      "target": "Recompiled.CullPatch.func_800A105C",
+      "mode": "replace"
+    },
+    {
+      "overlay": "game",
+      "address": "800A105C",
+      "target": "Recompiled.InterpGroupPatch.BeginAnimMesh",
+      "mode": "pre"
+    },
+    {
+      "overlay": "game",
+      "address": "800A105C",
+      "target": "Recompiled.InterpGroupPatch.EndMesh",
+      "mode": "post"
+    },
+    {
+      "overlay": "game",
+      "address": "800B41C8",
+      "target": "Recompiled.InterpGroupPatch.BeginStaticMesh",
+      "mode": "pre"
+    },
+    {
+      "overlay": "game",
+      "address": "800B41C8",
+      "target": "Recompiled.InterpGroupPatch.EndMesh",
+      "mode": "post"
+    },
+    {
+      "overlay": "ac",
+      "address": "80014144",
+      "mode": "precise"
+    },
+    {
+      "overlay": "ac",
+      "address": "8001494C",
+      "mode": "precise"
+    },
+    {
+      "overlay": "ag",
+      "address": "80011FB4",
+      "mode": "precise"
+    },
+    {
+      "overlay": "ag",
+      "address": "80015368",
+      "mode": "precise"
+    },
+    {
+      "overlay": "ee",
+      "address": "80014E48",
+      "mode": "precise"
+    },
+    {
+      "overlay": "gy1",
+      "address": "80012010",
+      "mode": "precise"
+    },
+    {
+      "overlay": "gy2",
+      "address": "8001556C",
+      "mode": "precise"
+    },
+    {
+      "overlay": "gy2",
+      "address": "800166D8",
+      "mode": "precise"
+    },
+    {
+      "overlay": "hr",
+      "address": "80014F7C",
+      "mode": "precise"
+    },
+    {
+      "overlay": "game",
+      "address": "80029470",
+      "mode": "precise"
+    },
+    {
+      "overlay": "game",
+      "address": "80029AFC",
+      "mode": "precise"
+    },
+    {
+      "overlay": "game",
+      "address": "800551C0",
+      "mode": "precise"
+    },
+    {
+      "overlay": "game",
+      "address": "80057D50",
+      "mode": "precise"
+    },
+    {
+      "overlay": "game",
+      "address": "8007C2D4",
+      "mode": "precise"
+    },
+    {
+      "overlay": "game",
+      "address": "8007CA68",
+      "mode": "precise"
+    },
+    {
+      "overlay": "game",
+      "address": "80088A58",
+      "mode": "precise"
+    },
+    {
+      "overlay": "game",
+      "address": "80089288",
+      "mode": "precise"
+    },
+    {
+      "overlay": "game",
+      "address": "80093FF8",
+      "mode": "precise"
+    },
+    {
+      "overlay": "game",
+      "address": "80099664",
+      "mode": "precise"
+    },
+    {
+      "overlay": "pg",
+      "address": "80016844",
+      "mode": "precise"
+    },
+    {
+      "overlay": "pg",
+      "address": "80016D98",
+      "mode": "precise"
+    },
+    {
+      "overlay": "ps",
+      "address": "80017F30",
+      "mode": "precise"
+    },
+    {
+      "overlay": "ps",
+      "address": "800185EC",
+      "mode": "precise"
+    },
+    {
+      "overlay": "sf",
+      "address": "80015448",
+      "mode": "precise"
+    },
+    {
+      "overlay": "sf",
+      "address": "80015FF8",
+      "mode": "precise"
+    },
+    {
+      "overlay": "sf",
+      "address": "8001658C",
+      "mode": "precise"
+    },
+    {
+      "overlay": "sv",
+      "address": "80012870",
+      "mode": "precise"
+    },
+    {
+      "overlay": "zl",
+      "address": "80018360",
+      "mode": "precise"
+    },
+    {
+      "overlay": "game",
+      "address": "800A5774",
+      "mode": "precise"
+    },
+    {
+      "overlay": "tl",
+      "address": "800105C0",
+      "mode": "precise"
+    },
+    {
+      "overlay": "game",
+      "address": "800A0480",
+      "target": "Recompiled.InterpGroupPatch.UpdateCamera",
+      "mode": "post"
+    },
+    {
+      "overlay": "game",
+      "address": "8002D21C",
+      "target": "Recompiled.CameraControlPatch.AfterCameraUpdate",
+      "mode": "post"
+    },
+    {
+      "overlay": "game",
+      "address": "80041ADC",
+      "target": "Recompiled.EntityRangePatch.Begin",
+      "mode": "pre"
+    },
+    {
+      "overlay": "game",
+      "address": "80041ADC",
+      "target": "Recompiled.EntityRangePatch.End",
+      "mode": "post"
+    },
+    {
+      "overlay": "game",
+      "address": "80041BF8",
+      "target": "Recompiled.EntityRangePatch.Begin",
+      "mode": "pre"
+    },
+    {
+      "overlay": "game",
+      "address": "80041BF8",
+      "target": "Recompiled.EntityRangePatch.End",
+      "mode": "post"
+    },
+    {
+      "overlay": "game",
+      "address": "800420E4",
+      "target": "Recompiled.EntityRangePatch.BeforeRebuild",
+      "mode": "pre"
+    },
+    {
+      "overlay": "game",
+      "address": "800420E4",
+      "target": "Recompiled.EntityRangePatch.AfterRebuild",
+      "mode": "post"
+    },
+    {
+      "overlay": "game",
+      "address": "8002D21C",
+      "target": "Recompiled.WaterMaterialPatch.Update",
+      "mode": "post"
+    },
+    {
+      "overlay": "game",
+      "address": "80065660",
+      "target": "Recompiled.WaterMaterialPatch.BeginLevel",
+      "mode": "pre"
+    },
+    {
+      "overlay": "game",
+      "address": "80065904",
+      "target": "Recompiled.WaterMaterialPatch.EndLevel",
+      "mode": "pre"
+    },
+    {
+      "overlay": "game",
+      "address": "8007A0C0",
+      "target": "Recompiled.TerrainPatch.ReleaseFog",
+      "mode": "pre"
+    },
+    {
+      "overlay": "game",
+      "address": "800514CC",
+      "target": "Recompiled.TerrainPatch.ReleaseTerrain",
+      "mode": "pre"
+    },
+    {
+      "overlay": "game",
+      "address": "8004EAB8",
+      "target": "Recompiled.FadeWidenPatch.BeginFadeUpdate",
+      "mode": "pre"
+    },
+    {
+      "overlay": "game",
+      "address": "8004EAB8",
+      "target": "Recompiled.FadeWidenPatch.EndFadeUpdate",
+      "mode": "post"
+    },
+    {
+      "overlay": "game",
+      "address": "8009FD78",
+      "target": "Recompiled.InterpGroupPatch.BeginViewport",
+      "mode": "pre"
+    },
+    {
+      "overlay": "game",
+      "address": "8009FD78",
+      "target": "Recompiled.InterpGroupPatch.EndViewport",
+      "mode": "post"
+    },
+    {
+      "overlay": "game",
+      "address": "800A47C0",
+      "target": "Recompiled.PolyPoolPatch.Relocate",
+      "mode": "post"
+    },
+    {
+      "overlay": "game",
+      "address": "800A4830",
+      "target": "Recompiled.PolyPoolPatch.Restore",
+      "mode": "pre"
+    }
+  ],
+  "functions": [],
+  "relocations": [
+    {
+      "overlay": "game",
+      "comment": "the game uses a fixed table of 100 grid units, and there is an array right after it that wont let me expand it for widescreen, this will put it on another location so i can increase the size",
+      "name": "gapsPolySquaresCaptured",
+      "address": "800EEA24",
+      "size": "0x194",
+      "to": "80300000"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+using Hexa.NET.ImGui;
+using RecompOne.Runtime.Config;
+using RecompOne.UI;
+
+namespace Recompiled;
+
+public static class WidescreenOptions
+{
+    public static readonly Option<float> Aspect = Options.Float("widescreen.aspect", 16f / 9f)
+        .Normalized(static v => Math.Clamp(v, 1f, 3f));
+    public static readonly Option<bool> OriginalAspect = Options.Bool("widescreen.original_aspect");
+}
+
+public static class RenderOptions
+{
+    public static readonly Option<float> DrawDistance = Options.Float("render.draw_distance", 1f)
+        .Normalized(static v => Math.Clamp(v, 1f, 3f));
+    public static readonly Option<bool> BetterRendering = Options.Bool("render.better_rendering", true);
+
+    // pickups/enemies range multiplier
+    public static readonly Option<float> ObjectDistance = Options.Float("render.object_distance", 2f)
+        .Normalized(static v => Math.Clamp(v, 1f, 3f));
+
+    // fov multiplier, 1 = original (shorter GTE H)
+    public static readonly Option<float> Fov = Options.Float("render.fov", 1f)
+        .Normalized(static v => Math.Clamp(v, 0.8f, 1.6f));
+}
+
+public static class WidescreenSettings
+{
+    static readonly (string Label, float Value)[] _presets =
+    [
+        ("4:3", 4f / 3f),
+        ("16:10", 16f / 10f),
+        ("16:9", 16f / 9f),
+        ("21:9", 21f / 9f),
+    ];
+    
+    public static void Register()
+    {
+        SettingsPages.Page(SettingsPages.Display)
+            .Add("widescreen", DrawWidescreen, 150)
+            .Add("rendering", DrawRendering, 160);
+    }
+    
+    static void DrawWidescreen()
+    {
+        float aspect = WidescreenOptions.Aspect;
+        bool original = WidescreenOptions.OriginalAspect;
+        int selected = MatchPreset(aspect);
+        string label = original ? Localization.T("widescreen.original") : selected >= 0 ? _presets[selected].Label : Localization.T("widescreen.custom");
+        
+        string[] items = [Localization.T("widescreen.original"), .. _presets.Select(static p => p.Label), Localization.T("widescreen.custom")];
+        int index = original ? 0 : selected >= 0 ? selected + 1 : items.Length - 1;
+        
+        Ui.Text(Localization.T("widescreen.aspect"));
+        if (Ui.Combo("##aspect-preset", label, items, ref index))
+        {
+            if (index == 0) WidescreenOptions.OriginalAspect.Value = true;
+            else Apply(index <= _presets.Length ? _presets[index - 1].Value : aspect);
+        }
+        
+        if (original) ImGui.BeginDisabled();
+        float custom = aspect;
+        if (Ui.Slider("##aspect-custom", ref custom, 1.0f, 2.5f, "%.3f : 1"))
+            Apply(custom);
+        if (original) ImGui.EndDisabled();
+    }
+
+    static void DrawRendering()
+    {
+        Ui.Text(Localization.T("render.draw_distance"));
+        float distance = RenderOptions.DrawDistance;
+        if (Ui.Slider("##draw-distance", ref distance, 1.0f, 3.0f, "%.2fx"))
+            RenderOptions.DrawDistance.Value = distance;
+        SettingsWidgets.Note("render.draw_distance_hint");
+
+        ImGui.Spacing();
+
+        Ui.Text(Localization.T("render.object_distance"));
+        float objects = RenderOptions.ObjectDistance;
+        if (Ui.Slider("##object-distance", ref objects, 1.0f, 3.0f, "%.2fx"))
+            RenderOptions.ObjectDistance.Value = objects;
+        SettingsWidgets.Note("render.object_distance_hint");
+
+        ImGui.Spacing();
+
+        Ui.Text(Localization.T("render.fov"));
+        float fov = RenderOptions.Fov;
+        if (Ui.Slider("##fov", ref fov, 0.8f, 1.6f, "%.2fx"))
+            RenderOptions.Fov.Value = fov;
+        SettingsWidgets.Note("render.fov_hint");
+
+        ImGui.Spacing();
+        
+        SettingsWidgets.Toggle(RenderOptions.BetterRendering, "render.better_terrain");
+        SettingsWidgets.Note("render.better_terrain_hint");
+    }
+    
+    static int MatchPreset(float aspect)
+    {
+        for (int i = 0; i < _presets.Length; i++)
+            if (MathF.Abs(_presets[i].Value - aspect) < 0.001f) return i;
+        return -1;
+    }
+    
+    static void Apply(float aspect)
+    {
+        WidescreenOptions.Aspect.Value = aspect;
+        WidescreenOptions.OriginalAspect.Value = false;
+    }
+}

@@ -1,0 +1,190 @@
+{
+    "strings": {
+
+        "widescreen.aspect": {
+            "en": "Aspect ratio",
+            "pt-BR": "Proporção de tela",
+            "es-419": "Relación de aspecto",
+            "fr-fr": "Ratio d'écran"
+        },
+        "widescreen.original": {
+            "en": "Original",
+            "pt-BR": "Original",
+            "es-419": "Original",
+            "fr-fr": "Original"
+        },
+        "widescreen.custom": {
+            "en": "Custom",
+            "pt-BR": "Personalizada",
+            "es-419": "Personalizado",
+            "fr-fr": "Personnalisé"
+        },
+        "render.draw_distance": {
+            "en": "Draw distance",
+            "pt-BR": "Distancia de desenho",
+            "es-419": "Distancia de dibujado",
+            "fr-fr": "Distance d'affichage"
+        },
+        "render.draw_distance_hint": {
+            "en": "Increases the terrain view distance",
+            "pt-BR": "Aumenta a distancia de visao do terreno",
+            "es-419": "Aumenta la distancia de vision del terreno",
+            "fr-fr": "Augmente la distance d'affichage"
+        },
+        "qol.controls": {
+            "en": "Controls",
+            "pt-BR": "Controles",
+            "es-419": "Controles",
+            "fr-fr": "Commandes"
+        },
+        "controls.modern_layout": {
+            "en": "Modern layout (Cross jumps, Square attacks)",
+            "pt-BR": "Layout moderno (X pula, Quadrado ataca)",
+            "es-419": "Diseño moderno (X salta, Cuadrado ataca)",
+            "fr-fr": "Disposition moderne (Croix saute, Carré attaque)"
+        },
+        "controls.modern_layout.hint": {
+            "en": "Changes the game's default button layout. Menus keep Cross as confirm. Leave the launcher's controller mapping at default.",
+            "pt-BR": "Muda o layout padrão de botões do próprio jogo. Nos menus o X continua confirmando. Deixe o mapeamento do controle no launcher no padrão.",
+            "es-419": "Cambia el diseño de botones del juego. En los menús X sigue confirmando.",
+            "fr-fr": "Change la disposition des boutons du jeu. La Croix confirme toujours dans les menus."
+        },
+        "qol.cheats": {
+            "en": "Cheats",
+            "pt-BR": "Trapaças",
+            "es-419": "Trucos",
+            "fr-fr": "Astuces"
+        },
+        "cheats.unlock_menu": {
+            "en": "Unlock the game's cheat menu",
+            "pt-BR": "Liberar o menu de trapaças do jogo",
+            "es-419": "Desbloquear el menú de trucos del juego",
+            "fr-fr": "Débloquer le menu d'astuces du jeu"
+        },
+        "cheats.unlock_menu.hint": {
+            "en": "Shows the original CHEATS page in the pause menu (super cheat, complete level, invulnerability, items, gold, chalice).",
+            "pt-BR": "Mostra a página original de TRAPAÇAS no menu de pausa (super trapaça, completar nível, invulnerabilidade, itens, ouro, cálice).",
+            "es-419": "Muestra la página original de TRUCOS en el menú de pausa.",
+            "fr-fr": "Affiche la page d'astuces d'origine dans le menu pause."
+        },
+        "cheats.infinite_health": {
+            "en": "Infinite health",
+            "pt-BR": "Vida infinita",
+            "es-419": "Vida infinita",
+            "fr-fr": "Vie infinie"
+        },
+        "cheats.infinite_health.hint": {
+            "en": "Dan's energy never goes down.",
+            "pt-BR": "A energia do Dan nunca diminui.",
+            "es-419": "La energía de Dan nunca baja.",
+            "fr-fr": "L'énergie de Dan ne baisse jamais."
+        },
+        "render.object_distance": {
+            "en": "Object distance",
+            "pt-BR": "Distância dos objetos",
+            "es-419": "Distancia de objetos",
+            "fr-fr": "Distance des objets"
+        },
+        "render.object_distance_hint": {
+            "en": "How far pickups, enemies and props appear. 1.00x is the original; higher values keep more entities active.",
+            "pt-BR": "De quão longe aparecem coletáveis, inimigos e objetos. 1.00x é o original; valores maiores mantêm mais entidades ativas.",
+            "es-419": "Desde qué distancia aparecen objetos y enemigos. 1.00x es el original.",
+            "fr-fr": "Distance d'apparition des objets et ennemis. 1.00x correspond à l'original."
+        },
+        "render.fov": {
+            "en": "Field of view",
+            "pt-BR": "Campo de visão",
+            "es-419": "Campo de visión",
+            "fr-fr": "Champ de vision"
+        },
+        "render.fov_hint": {
+            "en": "Widens the camera view. 1.00x is the original.",
+            "pt-BR": "Amplia a visão da câmera. 1.00x é o original.",
+            "es-419": "Amplía la vista de la cámara. 1.00x es el original.",
+            "fr-fr": "Élargit la vue de la caméra. 1.00x correspond à l'original."
+        },
+        "render.better_terrain": {
+            "en": "Better rendering",
+            "pt-BR": "Melhor renderizacao",
+            "es-419": "Mejor renderizado",
+            "fr-fr": "Meilleur rendu"
+        },
+        "render.better_terrain_hint": {
+            "en": "Uses smooth terrain rendering with floating point precision and depth buffering.",
+            "pt-BR": "Usa renderizacao suave do terreno com precisao em ponto flutuante e buffer de profundidade.",
+            "es-419": "Usa renderizado suave del terreno con precision de punto flotante y buffer de profundidad.",
+            "fr-fr": "Améliore le rendu du terrain en utilisant un rendu à virgule flottante."
+        },
+        "menu.misc": {
+            "en": "Misc",
+            "pt-BR": "Diversos",
+            "es-419": "Varios",
+            "fr-fr": "Divers"
+        },
+        "panel.qol": {
+            "en": "Quality of Life",
+            "pt-BR": "Qualidade de vida",
+            "es-419": "Calidad de vida",
+            "fr-fr": "Options de confort"
+        },
+        "qol.camera": {
+            "en": "Camera",
+            "pt-BR": "Câmera",
+            "es-419": "Cámara",
+            "fr-fr": "Caméra"
+        },
+        "qol.camera_control": {
+            "en": "Right stick camera",
+            "pt-BR": "Câmera no analógico direito",
+            "es-419": "Cámara con el stick derecho",
+            "fr-fr": "Caméra sur le stick droit"
+        },
+        "qol.camera_control.hint": {
+            "en": "Orbit the camera around Dan with the right analog stick.",
+            "pt-BR": "Gira a câmera em volta do Dan com o analógico direito.",
+            "es-419": "Gira la cámara alrededor de Dan con el stick derecho.",
+            "fr-fr": "Permet de faire tourner la caméra autour de Daniel avec le stick droit."
+        },
+        "qol.camera_recenter": {
+            "en": "Auto recenter",
+            "pt-BR": "Recentralizar automaticamente",
+            "es-419": "Recentrar automáticamente",
+            "fr-fr": "Recentrer automatiquement"
+        },
+        "qol.camera_recenter.hint": {
+            "en": "After walking for a moment without touching the right stick the camera goes back to its normal position.",
+            "pt-BR": "Depois de andar um pouco sem tocar no analógico direito a câmera volta para a posição normal.",
+            "es-419": "Tras caminhar un momento sin tocar el stick derecho la cámara vuelve a su posición normal.",
+            "fr-fr": "La caméra retourne automatiquement à sa position normale après avoir marché un moment sans toucher le stick droit."
+        },
+        "qol.invert_camera_x": {
+            "en": "Invert horizontal",
+            "pt-BR": "Inverter horizontal",
+            "es-419": "Invertir horizontal",
+            "fr-fr": "Inversion horizontale"
+        },
+        "qol.invert_camera_x.hint": {
+            "en": "Reverses left and right on the right stick.",
+            "pt-BR": "Inverte esquerda e direita no analógico direito.",
+            "es-419": "Invierte izquierda y derecha en el stick derecho.",
+            "fr-fr": "Inverse la gauche et la droite sur le stick droit."
+        },
+        "qol.invert_camera_y": {
+            "en": "Invert vertical",
+            "pt-BR": "Inverter vertical",
+            "es-419": "Invertir vertical",
+            "fr-fr": "Inversion verticale"
+        },
+        "qol.invert_camera_y.hint": {
+            "en": "Reverses up and down on the right stick.",
+            "pt-BR": "Inverte cima e baixo no analógico direito.",
+            "es-419": "Invierte arriba y abajo en el stick derecho.",
+            "fr-fr": "Inverse le haut et le bas sur le stick droit."
+        },
+        "qol.no_camera_collision": {
+            "en": "Disable camera collision",
+            "pt-BR": "Desativar colisão da câmera",
+            "es-419": "Desactivar colisión de la cámara"
+        }
+    }
+}
