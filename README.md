@@ -149,7 +149,7 @@ credits listed above.
 
 ## Legal
 
-This project is not affiliated with or endorsed by Sony Interactive Entertainment or BlackLabelHQ. MediEvil and
+This project is not affiliated with or endorsed by Sony Interactive Entertainment. MediEvil and
 PlayStation are trademarks of Sony Interactive Entertainment. This repository contains no code or data from the game:
 the game code is recompiled locally from your own disc. Release builds contain the recompiled program code only, like
 the upstream MediEvil Recomp releases; all game data (graphics, audio, video, levels) is read from your disc. You need
